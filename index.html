@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Brasa Prime Burgers</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page-shell">
+    <section class="hero-panel">
+      <div class="hero-background" aria-hidden="true">
+        <video autoplay muted loop playsinline preload="auto">
+          <source src="img/video%20burguer.mp4" type="video/mp4">
+        </video>
+      </div>
+
+      <header class="topbar">
+        <div class="logo">Brasa <span>Prime</span></div>
+
+        <div class="nav-wrap">
+          <nav class="nav-links" aria-label="Navega&ccedil;&atilde;o principal">
+            <a href="#home">Inicio</a>
+            <a href="#menu">Menu</a>
+            <a href="#about">Sobre</a>
+            <a href="#contact">Contato</a>
+          </nav>
+          <a class="btn btn-secondary" href="https://wa.me/5511999999999?text=Ol%C3%A1%21%20Quero%20fazer%20um%20pedido%20na%20Brasa%20Prime." target="_blank" rel="noopener noreferrer">Peça agora!</a>
+        </div>
+      </header>
+
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow">Burger Experience Premium</div>
+          <h1 id="home">
+            O hamb&uacute;rguer
+            <span>que voc&ecirc; nunca esquece</span>
+          </h1>
+          <p>
+            Ingredientes selecionados, carne no ponto certo e uma experi&ecirc;ncia feita para quem busca sabor marcante em cada mordida. 
+            Sofistica&ccedil;&atilde;o, conforto e entrega sem espera.
+          </p>
+
+          <ul class="highlights" aria-label="Destaques principais">
+            <li><span class="marker">01</span>Ingredientes frescos</li>
+            <li><span class="marker">02</span>Sabor artesanal</li>
+            <li><span class="marker">03</span>Entrega r&aacute;pida</li>
+          </ul>
+
+          <div class="cta-group">
+            <a class="btn btn-primary" href="https://wa.me/5511999999999?text=Ol%C3%A1%21%20Quero%20pedir%20um%20hamb%C3%BArguer%20na%20Brasa%20Prime." target="_blank" rel="noopener noreferrer">Pedir Agora</a>
+            <a class="btn btn-secondary" href="#menu">Ver Card&aacute;pio</a>
+          </div>
+        </div>
+
+        <div class="media-placeholder" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <section class="menu-section" id="menu" aria-labelledby="menu-title">
+      <div class="section-heading">
+        <div>
+          <div class="eyebrow">Cardapio da Casa</div>
+          <h2 id="menu-title">Escolha o seu proximo favorito</h2>
+        </div>
+        <p>
+          Uma selecao criada para combinar carne suculenta, ingredientes frescos e acompanhamentos que completam a experiencia Brasa Prime.
+        </p>
+      </div>
+
+      <div class="menu-tabs" aria-label="Categorias do cardapio">
+        <button class="menu-tab is-active" type="button" data-menu-target="burgers">Burgers</button>
+        <button class="menu-tab" type="button" data-menu-target="combos">Combos</button>
+        <button class="menu-tab" type="button" data-menu-target="sides">Acompanhamentos</button>
+        <button class="menu-tab" type="button" data-menu-target="drinks">Bebidas</button>
+      </div>
+
+      <div class="menu-panels">
+        <div class="menu-panel is-active" data-menu-panel="burgers">
+          <div class="menu-grid">
+            <article class="menu-card menu-card-featured">
+              <span class="menu-badge">Mais pedido</span>
+              <h3>Prime Angus</h3>
+              <p>
+                Pao brioche, burger angus 180g, cheddar duplo, cebola caramelizada e maionese defumada.
+              </p>
+              <div class="menu-meta">
+                <span>180g</span>
+                <span>Cheddar duplo</span>
+                <span>Artesanal</span>
+              </div>
+              <div class="menu-footer">
+                <strong>R$ 34,90</strong>
+                <a class="btn btn-primary" href="https://wa.me/5511999999999?text=Ol%C3%A1%21%20Quero%20pedir%20o%20Prime%20Angus." target="_blank" rel="noopener noreferrer">Pedir</a>
+              </div>
+            </article>
+
+            <article class="menu-card">
+              <h3>Brasa Bacon</h3>
+              <p>
+                Blend bovino 160g, bacon crocante, queijo prato, alface, tomate e molho especial da casa.
+              </p>
+              <div class="menu-footer">
+                <strong>R$ 31,90</strong>
+                <a class="menu-link" href="https://wa.me/5511999999999?text=Ol%C3%A1%21%20Quero%20adicionar%20o%20Brasa%20Bacon%20ao%20meu%20pedido." target="_blank" rel="noopener noreferrer">Adicionar</a>
+              </div>
+            </article>
+
+            <article class="menu-card">
+              <h3>Smash Onion</h3>
+              <p>
+                Dois smash burgers, cebola na chapa, queijo americano e molho brasa no pao tostado.
+              </p>
+              <div class="menu-footer">
+                <strong>R$ 29,90</strong>
+                <a class="menu-link" href="https://wa.me/5511999999999?text=Ol%C3%A1%21%20Quero%20adicionar%20o%20Smash%20Onion%20ao%20meu%20pedido." target="_blank" rel="noopener noreferrer">Adicionar</a>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="menu-panel" data-menu-panel="combos" hidden>
+          <div class="menu-grid">
+            <article class="menu-card menu-card-featured">
+              <span class="menu-badge">Favorito da Casa</span>
+              <h3>Combo Angus Supreme</h3>
+              <p>
+                Prime Angus, fritas da brasa e refrigerante 350ml em uma combinacao premium para matar a fome com estilo.
+              </p>
+              <div class="menu-meta">
+                <span>Burger premium</span>
+                <span>Fritas inclusas</span>
+                <span>Bebida 350ml</span>
+              </div>
+              <div class="menu-footer">
+                <strong>R$ 46,90</strong>
+                <a class="btn btn-primary" href="https://wa.me/5511999999999?text=Ol%C3%A1%21%20Quero%20pedir%20o%20Combo%20Angus%20Supreme." target="_blank" rel="noopener noreferrer">Pedir</a>
+              </div>
+            </article>
+
+            <article class="menu-card">
+              <h3>Combo Smash Duplo</h3>
+              <p>
+                Smash Onion com fritas classicas e refrigerante gelado para um pedido equilibrado e rapido.
+              </p>
+              <div class="menu-footer">
+                <strong>R$ 41,90</strong>
+                <a class="menu-link" href="https://wa.me/5511999999999?text=Ol%C3%A1%21%20Quero%20pedir%20o%20Combo%20Smash%20Duplo." target="_blank" rel="noopener noreferrer">Adicionar</a>
+              </div>
+            </article>
+
+            <article class="menu-card">
+              <h3>Combo Bacon Lovers</h3>
+              <p>
+                Brasa Bacon com onion rings e refrigerante 350ml para quem quer uma experiencia intensa e crocante.
+              </p>
+              <div class="menu-footer">
+                <strong>R$ 43,90</strong>
+                <a class="menu-link" href="https://wa.me/5511999999999?text=Ol%C3%A1%21%20Quero%20pedir%20o%20Combo%20Bacon%20Lovers." target="_blank" rel="noopener noreferrer">Adicionar</a>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="menu-panel" data-menu-panel="sides" hidden>
+          <div class="menu-grid">
+            <article class="menu-card">
+              <h3>Onion Rings</h3>
+              <p>
+                Aneis de cebola empanados e sequinhos, servidos com molho cremoso especial da casa.
+              </p>
+              <div class="menu-footer">
+                <strong>R$ 19,90</strong>
+                <a class="menu-link" href="https://wa.me/5511999999999?text=Ol%C3%A1%21%20Quero%20adicionar%20Onion%20Rings%20ao%20meu%20pedido." target="_blank" rel="noopener noreferrer">Adicionar</a>
+              </div>
+            </article>
+
+            <article class="menu-card">
+              <h3>Batata Cheddar e Bacon</h3>
+              <p>
+                Porcao generosa de fritas cobertas com cheddar cremoso e bacon crocante finalizado na hora.
+              </p>
+              <div class="menu-footer">
+                <strong>R$ 24,90</strong>
+                <a class="menu-link" href="https://wa.me/5511999999999?text=Ol%C3%A1%21%20Quero%20adicionar%20Batata%20Cheddar%20e%20Bacon%20ao%20meu%20pedido." target="_blank" rel="noopener noreferrer">Adicionar</a>
+              </div>
+            </article>
+
+            <article class="menu-card">
+              <h3>Nuggets Crocantes</h3>
+              <p>
+                Pedacos empanados por fora e suculentos por dentro, acompanhados de molho barbecue artesanal.
+              </p>
+              <div class="menu-footer">
+                <strong>R$ 17,90</strong>
+                <a class="menu-link" href="https://wa.me/5511999999999?text=Ol%C3%A1%21%20Quero%20adicionar%20Nuggets%20Crocantes%20ao%20meu%20pedido." target="_blank" rel="noopener noreferrer">Adicionar</a>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="menu-panel" data-menu-panel="drinks" hidden>
+          <div class="menu-grid">
+            <article class="menu-card">
+              <h3>Refrigerante Lata</h3>
+              <p>
+                Coca-Cola, Guarana ou Sprite servidos bem gelados para acompanhar qualquer pedido da casa.
+              </p>
+              <div class="menu-footer">
+                <strong>R$ 7,90</strong>
+                <a class="menu-link" href="https://wa.me/5511999999999?text=Ol%C3%A1%21%20Quero%20adicionar%20um%20Refrigerante%20Lata%20ao%20meu%20pedido." target="_blank" rel="noopener noreferrer">Adicionar</a>
+              </div>
+            </article>
+
+            <article class="menu-card">
+              <h3>Suco Natural</h3>
+              <p>
+                Laranja, limao ou maracuja preparados na hora para quem prefere uma opcao mais fresca e leve.
+              </p>
+              <div class="menu-footer">
+                <strong>R$ 11,90</strong>
+                <a class="menu-link" href="https://wa.me/5511999999999?text=Ol%C3%A1%21%20Quero%20adicionar%20um%20Suco%20Natural%20ao%20meu%20pedido." target="_blank" rel="noopener noreferrer">Adicionar</a>
+              </div>
+            </article>
+
+            <article class="menu-card">
+              <h3>Cha Gelado da Casa</h3>
+              <p>
+                Bebida autoral levemente citrica, servida gelada e ideal para acompanhar burgers mais intensos.
+              </p>
+              <div class="menu-footer">
+                <strong>R$ 9,90</strong>
+                <a class="menu-link" href="https://wa.me/5511999999999?text=Ol%C3%A1%21%20Quero%20adicionar%20o%20Cha%20Gelado%20da%20Casa%20ao%20meu%20pedido." target="_blank" rel="noopener noreferrer">Adicionar</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section" id="about" aria-labelledby="about-title">
+      <div class="about-copy">
+        <div class="eyebrow">Nossa Historia</div>
+        <h2 id="about-title">Criada para entregar sabor marcante, atendimento premium e qualidade constante</h2>
+        <p>
+          A Brasa Prime Burgers foi criada em 2018 com a proposta de oferecer hamburgueres artesanais com um padrao elevado, unindo ingredientes selecionados, preparo cuidadoso e uma experiencia moderna.
+        </p>
+        <p>
+          Desde a inauguracao, cada detalhe foi pensado para valorizar o sabor e manter a consistencia da casa, do pao macio ao ponto ideal da carne, sempre com montagem feita na hora.
+        </p>
+
+        <div class="about-highlights">
+          <article class="about-highlight">
+            <span class="about-label">Fundacao</span>
+            <strong>Desde 2018</strong>
+            <p>Uma hamburgueria criada para transformar pedidos simples em experiencias memoraveis.</p>
+          </article>
+
+          <article class="about-highlight">
+            <span class="about-label">Endereco</span>
+            <strong>Rua das Brasas, 245</strong>
+            <p>Centro Gourmet, Sao Paulo - SP, em um ponto conhecido pela boa gastronomia.</p>
+          </article>
+        </div>
+      </div>
+
+      <div class="about-panel">
+        <article class="quality-card">
+          <span class="menu-badge">Qualidade em Primeiro Lugar</span>
+          <h3>Compromisso real com frescor, sabor e excelencia</h3>
+          <p>
+            A qualidade da Brasa Prime esta na escolha dos ingredientes, no cuidado com o preparo e no controle de cada pedido antes de sair para a mesa ou para entrega.
+          </p>
+
+          <ul class="quality-list" aria-label="Diferenciais de qualidade">
+            <li>Carnes selecionadas e preparo no ponto ideal</li>
+            <li>Ingredientes frescos recebidos e organizados diariamente</li>
+            <li>Receitas autorais com sabor marcante e identidade propria</li>
+            <li>Atendimento agil para manter uma experiencia premium</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="contact-copy">
+        <div class="eyebrow">Contato</div>
+        <h2 id="contact-title">Fale com a Brasa Prime e faca seu pedido sem espera</h2>
+        <p>
+          Estamos prontos para atender voce no salao, na retirada e no delivery. Entre em contato pelo WhatsApp e receba um atendimento rapido para montar seu pedido.
+        </p>
+
+        <div class="contact-actions">
+          <a class="btn btn-primary" href="https://wa.me/5511999999999?text=Ol%C3%A1%21%20Quero%20fazer%20um%20pedido%20na%20Brasa%20Prime." target="_blank" rel="noopener noreferrer">Chamar no WhatsApp</a>
+          <a class="btn btn-secondary" href="tel:+5511999999999">(11) 99999-9999</a>
+        </div>
+      </div>
+
+      <div class="contact-grid">
+        <article class="contact-card">
+          <span class="about-label">Endereco</span>
+          <strong>Rua das Brasas, 245</strong>
+          <p>Centro Gourmet, Sao Paulo - SP</p>
+        </article>
+
+        <article class="contact-card">
+          <span class="about-label">Horario</span>
+          <strong>Todos os dias</strong>
+          <p>Das 18h as 23h30, com atendimento presencial e delivery.</p>
+        </article>
+
+        <article class="contact-card">
+          <span class="about-label">WhatsApp</span>
+          <strong>(11) 99999-9999</strong>
+          <p>Pedidos, duvidas, reservas e informacoes em atendimento direto.</p>
+        </article>
+
+        <article class="contact-card contact-card-accent">
+          <span class="menu-badge">Entrega Rapida</span>
+          <h3>Seu pedido sai com agilidade e o mesmo padrao premium da casa</h3>
+          <a class="contact-link" href="https://wa.me/5511999999999?text=Ol%C3%A1%21%20Quero%20falar%20com%20a%20Brasa%20Prime." target="_blank" rel="noopener noreferrer">Abrir atendimento</a>
+        </article>
+      </div>
+    </section>
+
+    <footer class="site-footer" aria-label="Rodape do site">
+      <p>&copy; Gabriel Mulato. Todos os direitos reservados.</p>
+    </footer>
+  </main>
+
+  <script>
+    const menuTabs = document.querySelectorAll("[data-menu-target]");
+    const menuPanels = document.querySelectorAll("[data-menu-panel]");
+
+    menuTabs.forEach((tab) => {
+      tab.addEventListener("click", () => {
+        const target = tab.dataset.menuTarget;
+
+        menuTabs.forEach((item) => {
+          item.classList.toggle("is-active", item === tab);
+        });
+
+        menuPanels.forEach((panel) => {
+          const isActive = panel.dataset.menuPanel === target;
+          panel.hidden = !isActive;
+          panel.classList.toggle("is-active", isActive);
+        });
+      });
+    });
+  </script>
+</body>
+</html>
